@@ -90,16 +90,4 @@ Detectar spam email -> DeteccionSpamEmail.py
 
 Segmentación clientes -> SegmentacionClientes.py
 
-IA jugadores -> IAJugadores.py
-
-Consumo energético -> PrediccionConsumoEnergia.py
-
-Materiales Recicables -> MaterialesRecicables.py
-
-Jugadores baloncesto -> jugadoresbaloncestoEjerc.py
-
-Nivel de estrés -> NivelEstres.py
-
-Piezas industriales -> PiezasIndustriales.py
-
-Perfiles de Sueño -> PerfilesSueño.py
+Consumo Energético Satélites -> ConsumoEnergéticoSatélites.py
